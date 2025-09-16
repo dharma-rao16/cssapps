@@ -1,0 +1,14 @@
+body{
+              /*  background-color: silver;*/
+                background-image: url('dharma1.jpg');
+            }
+            p{
+                color: yellow;
+                background-color: red;
+                text-align: center;
+            }
+            h1{
+                text-align: center;
+                color: white;
+                background-color: aqua;
+            }
